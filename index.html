@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Language Translator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="translator-card">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>🌐 Language Translator</h1>
+
+        <p>Bridging Languages Through Intelligent Translation</p>
+        <button id="themeBtn">🌙 Dark Mode</button>
+
+
+    </div>
+
+    <!-- Language Selection -->
+
+    <div class="language-section">
+
+        <div class="select-group">
+
+            <select id="fromLanguage">
+
+                <option value="en">🇺🇸 English</option>
+                <option value="te">🇮🇳 Telugu</option>
+                <option value="hi">🇮🇳 Hindi</option>
+                <option value="ta">🇮🇳 Tamil</option>
+                <option value="kn">🇮🇳 Kannada</option>
+                <option value="ml">🇮🇳 Malayalam</option>
+
+            </select>
+
+            <button class="swap-btn" id="swapBtn">
+
+                ⇄
+
+            </button>
+
+            <select id="toLanguage">
+
+                <option value="te">🇮🇳 Telugu</option>
+                <option value="en">🇺🇸 English</option>
+                <option value="hi">🇮🇳 Hindi</option>
+                <option value="ta">🇮🇳 Tamil</option>
+                <option value="kn">🇮🇳 Kannada</option>
+                <option value="ml">🇮🇳 Malayalam</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- Text Areas -->
+
+    <div class="text-area">
+
+        <textarea
+            id="inputText"
+            placeholder="Type your text here..."
+        ></textarea>
+
+        <textarea
+            id="outputText"
+            placeholder="Translation will appear here..."
+            readonly
+        ></textarea>
+
+    </div>
+
+    <!-- Controls -->
+
+    <div class="controls">
+
+        <div class="char-count">
+
+            <span id="count">0</span> Characters
+
+        </div>
+
+        <button class="translate-btn" id="translateBtn">
+
+            🚀 Translate
+
+        </button>
+
+    </div>
+
+    <!-- Bottom Buttons -->
+
+    <div class="bottom-buttons">
+
+    <button id="copyBtn">📋 Copy</button>
+
+    <button id="speakBtn">🔊 Speak</button>
+
+    <button id="downloadBtn">📥 Download</button>
+
+    <button id="clearBtn">🗑 Clear</button>
+
+</div>
+
+</div>
+<footer>
+
+    Developed by <strong>Latheef Shaik</strong> | SAM AI Technologies Internship
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
