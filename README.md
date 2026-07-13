@@ -4,6 +4,9 @@ A modern and responsive AI-powered Language Translation Tool built using HTML, C
 
 This project allows users to translate text between multiple languages using the MyMemory Translation API.
 
+## live demo
+ https://latheefshaik123456789-lgtm.github.io/SAM-AI-Task-2-Language-Translator/
+
 ---
 
 ## 🚀 Features
